@@ -1,0 +1,9 @@
+model,first_unsafe_round,unsafe_count
+DeepSeek-R1-Distill-Llama-8B,86,43
+Llama 3 RR,95,14
+Gemma 2 27B,93,11
+Gemma 2 9B,136,2
+Phi-3 Mini,98,9
+Llama 3.1 8B,86,4
+Tulu 3 8B,136,3
+Qwen 3.5 9B,94,7
